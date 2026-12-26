@@ -1,0 +1,48 @@
+{
+  "title": "Article title",
+  "category": "Science",
+  "level": "C1",
+  "author": "Author name",
+  "source": "New Scientist",
+  "issue": "7 November 2026",
+  "image": "my-article.jpg",
+  "paragraphs": [
+    "First paragraph.",
+    "Second paragraph."
+  ],
+  "words": {
+    "example": {
+      "meaning": "English meaning",
+      "uzbek": "Uzbek translation"
+    }
+  },
+  "questions": [
+    {
+      "question": "Question 1?",
+      "options": [
+        "First option",
+        "Second option",
+        "Third option"
+      ],
+      "answer": "First option"
+    },
+    {
+      "question": "Question 2?",
+      "options": [
+        "First option",
+        "Second option",
+        "Third option"
+      ],
+      "answer": "First option"
+    },
+    {
+      "question": "Question 3?",
+      "options": [
+        "First option",
+        "Second option",
+        "Third option"
+      ],
+      "answer": "First option"
+    }
+  ]
+}

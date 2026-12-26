@@ -1,0 +1,67 @@
+{
+  "title": "Getting out of control",
+  "category": "Psychology",
+  "level": "C1–C2",
+  "author": "David Robson",
+  "source": "New Scientist",
+  "issue": "7 November 2026",
+  "image": "control.jpg",
+  "paragraphs": [
+    "In a review of Anna Lembke’s book Radical Surrender, David Robson considers the idea that an excessive desire to control our lives may contribute to unhappiness. Lembke, a psychiatrist, describes her own tendency to respond to uncertainty by trying to manage every aspect of her circumstances.",
+    "The book connects this desire for control with a theory of predictive processing. According to this account, the brain uses previous experiences to form expectations about the world. When reality differs from these expectations, the discrepancy produces a prediction error. We can respond by adjusting our expectations or attempting to change the world around us.",
+    "Lembke argues that people sometimes resist the uncomfortable emotions associated with uncertainty. They may deny unwelcome information or become excessively determined to make circumstances conform to their plans. Such responses can become counterproductive when the situation cannot realistically be changed.",
+    "The author also criticises a culture that encourages intense preoccupation with the self. Online environments may reinforce this tendency by offering opportunities for constant self-presentation and comparison. The reviewer notes, however, that some of the book’s broader cultural claims would benefit from stronger evidence.",
+    "The book ultimately invites readers to consider whether accepting uncertainty could be more helpful than trying to eliminate it. This does not mean abandoning responsibility. Rather, it involves recognising the limits of personal control and responding more flexibly when events do not follow our expectations."
+  ],
+  "words": {
+    "discrepancy": {
+      "meaning": "A difference between things expected to agree",
+      "uzbek": "Tafovut"
+    },
+    "counterproductive": {
+      "meaning": "Having the opposite of the intended effect",
+      "uzbek": "Teskari natija beruvchi"
+    },
+    "preoccupation": {
+      "meaning": "Persistent concern or attention",
+      "uzbek": "Haddan tashqari bandlik"
+    },
+    "conform": {
+      "meaning": "Match an expectation or standard",
+      "uzbek": "Mos kelmoq"
+    },
+    "uncertainty": {
+      "meaning": "A state of not knowing what will happen",
+      "uzbek": "Noaniqlik"
+    }
+  },
+  "questions": [
+    {
+      "question": "What is the central concern?",
+      "options": [
+        "Excessive desire for control",
+        "Lack of technology",
+        "Physical exercise"
+      ],
+      "answer": "Excessive desire for control"
+    },
+    {
+      "question": "What is a prediction error?",
+      "options": [
+        "A deliberate lie",
+        "A difference between expectation and reality",
+        "A successful plan"
+      ],
+      "answer": "A difference between expectation and reality"
+    },
+    {
+      "question": "What does the reviewer note about some claims?",
+      "options": [
+        "They are all proven",
+        "They concern only mathematics",
+        "They need stronger evidence"
+      ],
+      "answer": "They need stronger evidence"
+    }
+  ]
+}

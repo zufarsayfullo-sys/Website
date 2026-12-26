@@ -1,0 +1,62 @@
+{
+  "title": "Russia and China are using AI to stage cyberattacks on the UK",
+  "category": "Technology",
+  "level": "C1",
+  "author": "Matthew Sparkes",
+  "source": "New Scientist",
+  "issue": "24 October 2026",
+  "image": "cyber.jpg",
+  "paragraphs": [
+    "British intelligence officials have warned that hostile states are incorporating artificial intelligence into cyber operations. The National Cyber Security Centre describes a persistent threat from Russia and China, alongside activity associated with other countries. AI is also becoming an important part of the UK’s defensive response.",
+    "Paul Chichester, an official at the centre, argues that cyber operations are increasingly integral to intelligence work. Artificial intelligence is accelerating an already changing environment, creating new challenges for organisations responsible for national security.",
+    "The centre is investigating how AI can help identify weaknesses in computer systems and improve defensive capabilities. Chichester suggests that smaller, specialised models could be useful in engineering investigations, rather than relying exclusively on enormous general-purpose systems.",
+    "The broader challenge is to maintain effective protection as threats evolve. Officials stress that defensive organisations must continually adapt, while avoiding the assumption that AI alone can solve every security problem."
+  ],
+  "words": {
+    "persistent": {
+      "meaning": "Continuing over time",
+      "uzbek": "Davomli"
+    },
+    "integral": {
+      "meaning": "Essential to a whole",
+      "uzbek": "Ajralmas"
+    },
+    "capabilities": {
+      "meaning": "Abilities to perform tasks",
+      "uzbek": "Imkoniyatlar"
+    },
+    "specialised": {
+      "meaning": "Designed for a particular purpose",
+      "uzbek": "Ixtisoslashgan"
+    }
+  },
+  "questions": [
+    {
+      "question": "What is the main concern?",
+      "options": [
+        "AI is changing cyber threats",
+        "Computers are disappearing",
+        "AI has no security applications"
+      ],
+      "answer": "AI is changing cyber threats"
+    },
+    {
+      "question": "How can AI help defenders?",
+      "options": [
+        "By ending all international disputes",
+        "By identifying weaknesses",
+        "By replacing every computer"
+      ],
+      "answer": "By identifying weaknesses"
+    },
+    {
+      "question": "What does the official suggest about smaller models?",
+      "options": [
+        "They are always useless",
+        "They must replace all software",
+        "They may help with specialised tasks"
+      ],
+      "answer": "They may help with specialised tasks"
+    }
+  ]
+}

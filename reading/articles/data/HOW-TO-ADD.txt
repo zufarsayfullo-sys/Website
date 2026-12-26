@@ -1,0 +1,16 @@
+HOW TO ADD A NEW ARTICLE
+
+1. Copy _template.json and rename it, for example: ocean-life.json
+   Use only small letters, numbers and - in the name.
+2. Fill in the title, paragraphs, words and questions.
+   - There must be exactly 3 questions.
+   - "answer" must be exactly the same text as one of the options.
+3. Put the photo in the reading/articles folder and write its name in "image".
+4. Add the name (without .json) to index.json, for example: "ocean-life"
+   The order in index.json is the order on the page.
+
+Do not rename old article files: students' progress is saved under those names.
+
+ONE TIME ONLY: before adding the first new article, run
+allow-new-articles.sql in the Supabase SQL Editor. Without it, students can
+read new articles but cannot bookmark or complete them.

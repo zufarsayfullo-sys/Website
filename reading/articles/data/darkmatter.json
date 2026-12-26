@@ -1,0 +1,63 @@
+{
+  "title": "Dark matter detection",
+  "category": "Physics",
+  "level": "C2",
+  "author": "Chanda Prescod-Weinstein",
+  "source": "New Scientist",
+  "issue": "24 October 2026",
+  "image": "darkmatter.jpg",
+  "paragraphs": [
+    "Astronomical observations already provide strong evidence for dark matter. The movements of stars and galaxies, together with observations of ancient light, are consistent with the presence of an invisible component that interacts gravitationally. The outstanding question is what this component actually consists of.",
+    "Dark matter appears to outweigh ordinary visible matter by roughly five to one. However, several competing particle models can explain the astronomical evidence, making it difficult to distinguish among them.",
+    "Experiments such as LUX-ZEPLIN search for interactions between dark matter and ordinary atomic nuclei. A possible signal would require extensive verification before it could establish a discovery. Such evidence could help researchers identify the nature of dark matter more directly.",
+    "One candidate is a weakly interacting massive particle, or WIMP. Another is the axion, which may behave more like a wave on galactic scales. The distinction matters because these candidates can produce different patterns in astronomical observations.",
+    "Computer simulations allow scientists to predict those patterns and compare them with real data. The author describes research on axion models that avoids some common simplifying assumptions. Improving these calculations may make future comparisons more accurate and help scientists move from establishing the existence of dark matter to understanding its nature."
+  ],
+  "words": {
+    "gravitationally": {
+      "meaning": "Through the force of gravity",
+      "uzbek": "Gravitatsiya orqali"
+    },
+    "outstanding": {
+      "meaning": "Still unresolved",
+      "uzbek": "Hali hal qilinmagan"
+    },
+    "candidate": {
+      "meaning": "A possible explanation or choice",
+      "uzbek": "Nomzod"
+    },
+    "simplifying": {
+      "meaning": "Making less complex",
+      "uzbek": "Soddalashtiruvchi"
+    }
+  },
+  "questions": [
+    {
+      "question": "What is the outstanding question?",
+      "options": [
+        "What dark matter consists of",
+        "Whether stars exist",
+        "Whether gravity exists"
+      ],
+      "answer": "What dark matter consists of"
+    },
+    {
+      "question": "How may axions differ from WIMPs?",
+      "options": [
+        "They are visible stars",
+        "They may behave like waves",
+        "They are ordinary nuclei"
+      ],
+      "answer": "They may behave like waves"
+    },
+    {
+      "question": "Why improve simulations?",
+      "options": [
+        "To eliminate observations",
+        "To make all theories identical",
+        "To compare predictions with observations more accurately"
+      ],
+      "answer": "To compare predictions with observations more accurately"
+    }
+  ]
+}

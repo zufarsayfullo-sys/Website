@@ -56,6 +56,8 @@
     right: 16px;
     width: 36px;
     height: 36px;
+    padding: 0;
+    line-height: 1;
     border: none;
     border-radius: 50%;
     background: #f1f5f9;
@@ -285,4 +287,51 @@
     .ef-auth-modal * {
         transition: none;
     }
+}
+
+/* Show / hide password */
+.ef-auth-password {
+    position: relative;
+}
+
+.ef-auth-password input {
+    padding-right: 52px;
+}
+
+.ef-auth-password input::-ms-reveal {
+    display: none;
+}
+
+.ef-auth-modal .ef-auth-eye {
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #64748b;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.ef-auth-modal .ef-auth-eye:hover {
+    color: #192641;
+}
+
+.ef-auth-modal .ef-auth-eye:focus-visible {
+    outline-offset: -2px;
+}
+
+.ef-auth-eye-slash {
+    display: none;
+}
+
+.ef-auth-eye.is-visible .ef-auth-eye-slash {
+    display: inline;
 }

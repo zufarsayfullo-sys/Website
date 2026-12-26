@@ -60,17 +60,52 @@
         message.className = "ef-auth-message " + type;
     }
 
+    // Eye icon; the diagonal line is shown while the password is visible
+    const eyeIcon = `
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round"
+             stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/>
+            <circle cx="12" cy="12" r="3"/>
+            <path class="ef-auth-eye-slash" d="M4 4l16 16"/>
+        </svg>
+    `;
+
     function field(label, name, type, autocomplete) {
-        return `
-            <div class="ef-auth-field">
-                <label for="ef-${name}">${label}</label>
+
+        const input = `
                 <input id="ef-${name}"
                        name="${name}"
                        type="${type}"
                        autocomplete="${autocomplete}"
                        required>
+        `;
+
+        return `
+            <div class="ef-auth-field">
+                <label for="ef-${name}">${label}</label>
+                ${type === "password" ? `
+                <div class="ef-auth-password">
+                    ${input}
+                    <button type="button"
+                            class="ef-auth-eye"
+                            aria-controls="ef-${name}"
+                            aria-label="Show password"
+                            title="Show password">${eyeIcon}</button>
+                </div>` : input}
             </div>
         `;
+    }
+
+    function showPassword(button, visible) {
+
+        const text = visible ? "Hide password" : "Show password";
+
+        button.parentElement.querySelector("input").type =
+            visible ? "text" : "password";
+        button.classList.toggle("is-visible", visible);
+        button.setAttribute("aria-label", text);
+        button.title = text;
     }
 
     function link(label, target) {
@@ -213,6 +248,13 @@
 
     overlay.addEventListener("click", function (event) {
 
+        const eye = event.target.closest(".ef-auth-eye");
+
+        if (eye) {
+            showPassword(eye, !eye.classList.contains("is-visible"));
+            return;
+        }
+
         const target = event.target.closest("[data-mode]");
 
         if (target) {
@@ -271,6 +313,10 @@
         const originalText = submit.textContent;
 
         savedEmail = values.email || savedEmail;
+
+        // Hide passwords again so browsers can offer to save them
+        form.querySelectorAll(".ef-auth-eye")
+            .forEach(button => showPassword(button, false));
 
         busy = true;
         submit.disabled = true;

@@ -1,0 +1,67 @@
+{
+  "title": "Computer science shaken by AI",
+  "category": "Technology",
+  "level": "C1–C2",
+  "author": "Chris Stokel-Walker",
+  "source": "New Scientist",
+  "issue": "7 November 2026",
+  "image": "ai.jpg",
+  "paragraphs": [
+    "A reported mathematical breakthrough from OpenAI has prompted debate about a longstanding assumption in theoretical computer science. The company claims its AI models have found a way to challenge the exponential time hypothesis, an idea that places limits on how efficiently certain logical puzzles can be solved. The claim remains subject to independent scrutiny.",
+    "The hypothesis concerns problems for which a straightforward solution involves testing many combinations. Although shortcuts may exist, the assumption suggests that the computational effort still grows exponentially as the problem becomes larger. If a faster algorithm genuinely overturns this assumption, researchers may have to reconsider conclusions that depend on it.",
+    "The result does not directly resolve the famous P versus NP problem, which asks whether problems whose solutions can be checked efficiently can also be solved efficiently. It does, however, illustrate why a change to one fundamental assumption can have consequences across several areas of mathematics and computing.",
+    "The article also describes other mathematical and physical claims produced by AI, including work relating to quantum field theories. Such developments have generated excitement but also concern about the pace at which proprietary systems release results. Researchers need sufficient time to understand proofs and verify that the formal statements actually establish what is claimed.",
+    "Independent academic examination is therefore crucial. Even if a result overturns familiar ideas, it can create new questions and research opportunities. The challenge is not simply to produce discoveries quickly, but to establish their validity and understand their implications."
+  ],
+  "words": {
+    "hypothesis": {
+      "meaning": "A proposed explanation or assumption",
+      "uzbek": "Gipoteza"
+    },
+    "exponentially": {
+      "meaning": "At an increasingly rapid multiplicative rate",
+      "uzbek": "Eksponensial ravishda"
+    },
+    "scrutiny": {
+      "meaning": "Careful examination",
+      "uzbek": "Sinchkov tekshiruv"
+    },
+    "proprietary": {
+      "meaning": "Owned and controlled by a company",
+      "uzbek": "Xususiy mulkka oid"
+    },
+    "overturns": {
+      "meaning": "Invalidates or reverses",
+      "uzbek": "Bekor qiladi"
+    }
+  },
+  "questions": [
+    {
+      "question": "Which assumption is challenged?",
+      "options": [
+        "The theory of evolution",
+        "The exponential time hypothesis",
+        "The law of gravity"
+      ],
+      "answer": "The exponential time hypothesis"
+    },
+    {
+      "question": "Does the reported result settle P versus NP?",
+      "options": [
+        "No",
+        "Yes",
+        "It proves both answers"
+      ],
+      "answer": "No"
+    },
+    {
+      "question": "Why is independent examination important?",
+      "options": [
+        "To prevent all AI use",
+        "To speed up advertising",
+        "To verify the claims and their implications"
+      ],
+      "answer": "To verify the claims and their implications"
+    }
+  ]
+}

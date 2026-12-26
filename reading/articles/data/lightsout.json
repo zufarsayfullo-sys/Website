@@ -1,0 +1,63 @@
+{
+  "title": "Lights out",
+  "category": "Environment",
+  "level": "B2–C1",
+  "author": "Madeleine Cuff",
+  "source": "New Scientist",
+  "issue": "24 October 2026",
+  "image": "lightsout.jpg",
+  "paragraphs": [
+    "The Azores are home to a large proportion of the world’s Cory’s shearwaters. On Corvo, a small island with about 430 residents, young birds face a particular danger when they leave their nests for the first time.",
+    "The chicks normally begin their first flights at night, using natural light from the moon and stars to find the ocean. Artificial lighting can disorient them. Birds that crash onto the ground may be unable to take off again, leaving them vulnerable.",
+    "A rescue campaign called SOS Cagarro has operated in the Azores since 1995. Volunteers search for stranded birds at night, place them in artificial nests and later release them from nearby cliffs.",
+    "Corvo has also adopted a preventive approach. During five nights of the peak fledging period, public lighting is switched off between nine in the evening and midnight. This reduces the risk that young birds will be drawn away from their natural route.",
+    "The initiative illustrates how a small community can modify its behaviour to protect wildlife. It also allows residents to experience a darker night sky."
+  ],
+  "words": {
+    "disorient": {
+      "meaning": "Cause someone to lose their sense of direction",
+      "uzbek": "Yo‘nalishni yo‘qotishga sabab bo‘lmoq"
+    },
+    "stranded": {
+      "meaning": "Unable to leave a place",
+      "uzbek": "Qolib ketgan"
+    },
+    "fledging": {
+      "meaning": "Developing the ability to fly",
+      "uzbek": "Uchishni boshlash"
+    },
+    "preventive": {
+      "meaning": "Intended to stop a problem before it happens",
+      "uzbek": "Oldini oluvchi"
+    }
+  },
+  "questions": [
+    {
+      "question": "Why are artificial lights dangerous?",
+      "options": [
+        "They confuse young birds",
+        "They increase ocean temperatures",
+        "They destroy nests directly"
+      ],
+      "answer": "They confuse young birds"
+    },
+    {
+      "question": "What do volunteers do?",
+      "options": [
+        "Keep birds permanently",
+        "Rescue and release stranded birds",
+        "Remove all cliffs"
+      ],
+      "answer": "Rescue and release stranded birds"
+    },
+    {
+      "question": "How does Corvo prevent accidents?",
+      "options": [
+        "By closing the ocean",
+        "By lighting every street",
+        "By switching off public lighting during selected hours"
+      ],
+      "answer": "By switching off public lighting during selected hours"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Stone determined where early humans made their homes",
+  "category": "Archaeology",
+  "level": "C1",
+  "author": "Christa Lesté-Lasserre",
+  "source": "New Scientist",
+  "issue": "7 November 2026",
+  "image": "stone.jpg",
+  "paragraphs": [
+    "The Empty Quarter of the Arabian peninsula is now an immense desert, but during wetter periods in the past it contained lakes and freshwater habitats. Researchers have investigated why prehistoric people settled near some of these water sources while apparently avoiding others.",
+    "Water alone appears not to have been sufficient. Early humans depended on suitable stone to make tools, so the availability of rock may have influenced where they chose to live. Researchers examined ancient lake locations and evidence of human activity across the desert.",
+    "A team identified traces of lakes at 55 locations during an expedition that investigated 125 sites. At many lake sites, the researchers found no stone tools or other evidence of human settlement. To explore this pattern, they used a computer model to compare water sources and the distribution of geological materials with known archaeological sites.",
+    "The analysis suggested that a substantial proportion of land within reach of water lacked suitable stone. Prehistoric settlements were concentrated in places where both resources were available. Lakes supplied freshwater, but the surrounding geology could determine whether people had the raw materials necessary to manufacture tools.",
+    "People might have travelled elsewhere to obtain stone, or carried tools with them, but such strategies could make long-term settlement less practical. The findings support the idea that early humans selected their habitats carefully, particularly in challenging environments. The study highlights the importance of considering several resources together when reconstructing prehistoric migration and settlement."
+  ],
+  "words": {
+    "prehistoric": {
+      "meaning": "From the period before written records",
+      "uzbek": "Tarixdan oldingi"
+    },
+    "settlement": {
+      "meaning": "A place where people establish homes",
+      "uzbek": "Aholi manzilgohi"
+    },
+    "geology": {
+      "meaning": "The study or composition of rocks and the Earth",
+      "uzbek": "Geologiya"
+    },
+    "manufacture": {
+      "meaning": "Make or produce",
+      "uzbek": "Ishlab chiqarmoq"
+    },
+    "reconstructing": {
+      "meaning": "Building an understanding of something from evidence",
+      "uzbek": "Qayta tiklash"
+    }
+  },
+  "questions": [
+    {
+      "question": "What resources were especially important?",
+      "options": [
+        "Water and suitable stone",
+        "Gold and timber",
+        "Salt and metal"
+      ],
+      "answer": "Water and suitable stone"
+    },
+    {
+      "question": "Why did researchers use a computer model?",
+      "options": [
+        "To predict modern weather",
+        "To compare resources and archaeological sites",
+        "To manufacture tools"
+      ],
+      "answer": "To compare resources and archaeological sites"
+    },
+    {
+      "question": "What does the study suggest?",
+      "options": [
+        "All lakes were inhabited",
+        "Early humans settled randomly",
+        "Settlement depended on several resources"
+      ],
+      "answer": "Settlement depended on several resources"
+    }
+  ]
+}

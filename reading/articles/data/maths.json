@@ -1,0 +1,63 @@
+{
+  "title": "Counting on maths",
+  "category": "Mathematics",
+  "level": "C1",
+  "author": "Karmela Padavic-Callaghan",
+  "source": "New Scientist",
+  "issue": "24 October 2026",
+  "image": "maths.jpg",
+  "paragraphs": [
+    "In his book Six Maths Essentials: How to Model the World, mathematician Terence Tao presents mathematics as a practical and intellectually rewarding way of understanding everyday life. The reviewer argues that the book could encourage even readers who disliked mathematics at school to reconsider the subject.",
+    "The book introduces six areas: numbers, algebra, geometry, probability, analysis and dynamics. Tao combines explanations of basic ideas with historical background and examples of their relevance to contemporary mathematics.",
+    "Numbers support quantitative reasoning, while geometry allows us to investigate relationships beyond what we can directly see. Algebra provides a way to express general patterns without requiring every symbol to refer to a particular physical object.",
+    "Probability helps us reason about uncertainty, and dynamics examines how systems change over time. The reviewer finds these explanations accessible and informative, although the brevity of the book sometimes leaves difficult ideas without enough detail.",
+    "The central message is that mathematical knowledge can strengthen a person’s ability to understand technology and assess its limitations. The book is therefore presented as a starting point for further exploration rather than a comprehensive treatment of the subject."
+  ],
+  "words": {
+    "quantitative": {
+      "meaning": "Relating to numerical quantities",
+      "uzbek": "Miqdoriy"
+    },
+    "accessible": {
+      "meaning": "Easy to understand",
+      "uzbek": "Tushunarli"
+    },
+    "brevity": {
+      "meaning": "Shortness of expression",
+      "uzbek": "Qisqalik"
+    },
+    "comprehensive": {
+      "meaning": "Covering all important aspects",
+      "uzbek": "Har tomonlama"
+    }
+  },
+  "questions": [
+    {
+      "question": "What is the book’s main purpose?",
+      "options": [
+        "To make mathematics meaningful and approachable",
+        "To teach only advanced algebra",
+        "To discourage mathematical study"
+      ],
+      "answer": "To make mathematics meaningful and approachable"
+    },
+    {
+      "question": "What limitation does the reviewer mention?",
+      "options": [
+        "It has no examples",
+        "Some topics lack detail because the book is short",
+        "It is entirely about geometry"
+      ],
+      "answer": "Some topics lack detail because the book is short"
+    },
+    {
+      "question": "How can mathematics empower readers?",
+      "options": [
+        "By removing all uncertainty",
+        "By replacing every other subject",
+        "By helping them understand technology and its limitations"
+      ],
+      "answer": "By helping them understand technology and its limitations"
+    }
+  ]
+}

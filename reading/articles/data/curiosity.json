@@ -1,0 +1,71 @@
+{
+  "title": "Curiosity may drive brain complexity",
+  "category": "Neuroscience",
+  "level": "C1",
+  "author": "Jo Marchant",
+  "source": "New Scientist",
+  "issue": "7 November 2026",
+  "image": "curiosity.jpg",
+  "paragraphs": [
+    "What if curiosity is not merely a consequence of intelligence, but one of the forces that helps create it? Researchers at the University of Cambridge explored this possibility by studying how infants learn and by designing artificial neural networks that imitate aspects of their behaviour.",
+    "The researchers collected eye-tracking information from 275 infants aged between eight and fifteen months. The babies watched sequences of shapes whose positions followed learnable patterns. When the amount of new information they could gain began to decline, the infants tended to disengage and seek something different.",
+    "The team incorporated this principle into artificial networks. Some switched tasks when their learning rate fell below a threshold, whereas others switched randomly. Although both groups learned their training tasks, the curious networks were more successful when presented with unfamiliar problems. Their ability to combine existing knowledge in new ways suggested greater cognitive flexibility.",
+    "The researchers also placed the networks in a virtual three-dimensional environment and imposed a cost on long-distance connections. When this constraint was combined with curiosity, the networks developed interconnected modules resembling aspects of human brain architecture. The density of their connections initially increased and subsequently declined, a pattern reminiscent of the formation and pruning of synapses in childhood.",
+    "These results do not establish that curiosity causes human brain complexity. Further research is needed to determine whether less curious networks might eventually develop similar characteristics. Nevertheless, the findings raise questions about education: allowing children to choose among activities may encourage exploration rather than forcing them to remain focused on a single task."
+  ],
+  "words": {
+    "disengage": {
+      "meaning": "Stop paying attention or participating",
+      "uzbek": "Qiziqishni yo‘qotmoq"
+    },
+    "threshold": {
+      "meaning": "A level at which a change occurs",
+      "uzbek": "Chegara"
+    },
+    "subsequently": {
+      "meaning": "Afterwards",
+      "uzbek": "Keyinchalik"
+    },
+    "pruning": {
+      "meaning": "Removal of unnecessary connections",
+      "uzbek": "Keraksiz bog‘lanishlarni yo‘qotish"
+    },
+    "constraint": {
+      "meaning": "A restriction or limitation",
+      "uzbek": "Cheklov"
+    },
+    "reminiscent": {
+      "meaning": "Reminding someone of something",
+      "uzbek": "Eslatuvchi"
+    }
+  },
+  "questions": [
+    {
+      "question": "What is the central possibility explored?",
+      "options": [
+        "Curiosity may help shape complex brains",
+        "Intelligence prevents exploration",
+        "Infants cannot learn patterns"
+      ],
+      "answer": "Curiosity may help shape complex brains"
+    },
+    {
+      "question": "How did curious networks perform?",
+      "options": [
+        "Worse on every task",
+        "Better on unfamiliar tasks",
+        "They received no training"
+      ],
+      "answer": "Better on unfamiliar tasks"
+    },
+    {
+      "question": "What educational implication is suggested?",
+      "options": [
+        "Eliminate play",
+        "Require constant repetition",
+        "Offer children a choice of activities"
+      ],
+      "answer": "Offer children a choice of activities"
+    }
+  ]
+}

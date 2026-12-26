@@ -1,0 +1,68 @@
+{
+  "title": "How ancient peoples lived alongside art",
+  "category": "Archaeology",
+  "level": "C1–C2",
+  "author": "Benjamin Taub",
+  "source": "New Scientist",
+  "issue": "24 October 2026",
+  "image": "rockart.jpg",
+  "paragraphs": [
+    "In Portugal’s Côa valley, prehistoric engravings are scattered across an extensive open-air landscape. Archaeologists investigating Penascosa have discovered stone tools close to decorated rock surfaces, challenging the assumption that ancient art was confined to secluded ritual spaces.",
+    "The excavations revealed evidence of fires and tool production beside the engravings. Some of the material dates to approximately 26,000 or 27,000 years ago. These discoveries suggest that people carried out everyday activities in the same places where they created and viewed art.",
+    "The valley contains an exceptional collection of Palaeolithic engravings. Its dry conditions and resistant rock helped preserve images that might otherwise have disappeared. Similar discoveries elsewhere have encouraged researchers to reconsider the importance of outdoor art.",
+    "Stone tools made from materials originating in distant parts of Iberia suggest that the valley was connected to extensive networks of exchange. The similarities between engravings in different regions may reflect shared cultural knowledge among mobile communities.",
+    "At Fariseu, repeated images of female cattle and calves may have communicated information about animals or seasonal hunting. Researchers also propose that the images expressed shared stories and identities. These interpretations remain uncertain, but practical and symbolic purposes need not have been mutually exclusive.",
+    "The findings portray the valley as a meeting place where groups could exchange knowledge, hunt and interact. Rather than treating the engravings as isolated monuments, archaeologists increasingly see them as part of the social landscape inhabited by prehistoric people."
+  ],
+  "words": {
+    "engraving": {
+      "meaning": "An image cut into a surface",
+      "uzbek": "O‘yma tasvir"
+    },
+    "secluded": {
+      "meaning": "Away from other people",
+      "uzbek": "Xilvat"
+    },
+    "excavation": {
+      "meaning": "Digging to uncover historical remains",
+      "uzbek": "Arxeologik qazishma"
+    },
+    "mutually exclusive": {
+      "meaning": "Unable to exist together",
+      "uzbek": "Bir-birini istisno qiluvchi"
+    },
+    "inhabited": {
+      "meaning": "Lived in",
+      "uzbek": "Yashalgan"
+    }
+  },
+  "questions": [
+    {
+      "question": "What challenged the traditional view of rock art?",
+      "options": [
+        "Tools and hearths near engravings",
+        "Modern paintings",
+        "A lack of archaeological evidence"
+      ],
+      "answer": "Tools and hearths near engravings"
+    },
+    {
+      "question": "What do distant stone sources suggest?",
+      "options": [
+        "People never travelled",
+        "Networks of exchange existed",
+        "All tools were imported from France"
+      ],
+      "answer": "Networks of exchange existed"
+    },
+    {
+      "question": "What might the art have communicated?",
+      "options": [
+        "Only written laws",
+        "Nothing practical",
+        "Stories and hunting knowledge"
+      ],
+      "answer": "Stories and hunting knowledge"
+    }
+  ]
+}
