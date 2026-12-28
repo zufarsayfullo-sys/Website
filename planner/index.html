@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study Planner | English Flow</title>
+<link rel="icon" type="image/png" href="/favicon.png?v=2">
+<link rel="stylesheet" href="/assets/auth.css">
+<link rel="stylesheet" href="/assets/planner.css">
+</head>
+<body>
+<header><nav>
+  <a class="logo" href="/">English<span>Flow</span></a>
+  <div class="links"><a href="/">Home</a><a href="/planner/" aria-current="page">Study Planner</a><a href="/progress.html">My Progress</a></div>
+  <div id="auth-actions"></div>
+</nav></header>
+<main>
+  <p id="loading" role="status">Loading your planner…</p>
+
+  <section id="setup" hidden>
+    <h1 id="setup-title">Make your study plan</h1>
+    <p class="sub">Set your test date, your levels and the time you have. You can change everything later.</p>
+    <form id="form" novalidate>
+      <fieldset class="panel"><legend>Dates</legend>
+        <div class="row">
+          <label>First study day<input type="date" name="start" required></label>
+          <label>Test date<input type="date" name="test" required></label>
+        </div>
+      </fieldset>
+      <fieldset class="panel"><legend>Your levels</legend>
+        <p class="sub">Skills further from your target get more time. Not sure? Choose your best guess.</p>
+        <div class="row" id="levels"></div>
+      </fieldset>
+      <fieldset class="panel"><legend>Your time</legend>
+        <p class="sub">Choose how long you can study each day. Use “Rest” for days off.</p>
+        <label class="same">Same time every day<select id="same"></select></label>
+        <div class="week" id="week"></div>
+      </fieldset>
+      <fieldset class="panel"><legend>Your activities</legend>
+        <p class="sub">These match your levels. Untick what you don’t want, or give an activity more time.</p>
+        <div id="acts"></div>
+        <button type="button" class="btn" id="own">+ Add your own activity</button>
+      </fieldset>
+      <section class="panel preview" aria-labelledby="preview-title"><h2 id="preview-title">Your plan</h2><div id="preview"></div></section>
+      <p id="form-error" class="error" role="alert"></p>
+      <div class="bar-actions"><button class="btn primary" id="save-plan">Create my plan</button><button type="button" class="btn" id="cancel" hidden>Cancel</button></div>
+    </form>
+  </section>
+
+  <section id="dash" hidden>
+    <div class="head">
+      <div><h1>Study Planner</h1><p class="sub" id="countdown"></p></div>
+      <button type="button" class="btn" id="change">Change my plan</button>
+    </div>
+    <section class="panel" id="day" aria-label="Selected day"></section>
+    <section class="panel">
+      <div class="monthbar"><button type="button" class="btn" id="prev" aria-label="Previous month">‹</button><h2 id="month" aria-live="polite"></h2><button type="button" class="btn" id="next" aria-label="Next month">›</button></div>
+      <div class="cal" id="cal"></div>
+      <p class="key"><span><i class="k-part"></i>Some study</span><span><i class="k-ok"></i>✓ 80% of the goal</span><span><i class="k-full"></i>★ Full goal</span></p>
+      <h3>Hours each day</h3>
+      <div class="chartbox"><svg id="chart" viewBox="0 0 640 200" role="img"></svg><div id="tip" hidden></div></div>
+      <p class="key"><span><i class="k-bar"></i>Hours studied</span><span><i class="k-line"></i>Daily goal</span></p>
+    </section>
+    <section class="panel"><h2>Overall</h2>
+      <div class="total" id="total">0 h</div><p class="sub" id="total-line"></p>
+      <div class="meter" id="total-bar"><i></i></div>
+      <dl class="stats" id="stats"></dl>
+      <h3>By skill</h3><div id="skills"></div>
+    </section>
+  </section>
+  <p id="note" class="sub" role="status"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/assets/supabase.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/auth-ui.js"></script>
+<script src="/assets/planner-core.js"></script>
+<script src="/assets/planner.js"></script>
+</body>
+</html>
