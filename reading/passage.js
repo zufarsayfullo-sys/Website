@@ -195,9 +195,43 @@
   }
   function resetTime() { stopTimer(); seconds = (data.minutes || 20) * 60; }
 
+  function goTo(q) {
+    showTab('questions');
+    const n = document.getElementById('q' + q.number);
+    n.scrollIntoView({ block: 'center' });
+    (n.querySelector('input:checked:enabled') || n.querySelector('input:enabled') || n).focus({ preventScroll: true });
+  }
+
+  /* Window shown when some questions are still empty. */
+  function askUnanswered(left) {
+    const d = el('dialog', 'p-dialog'), floe = el('img'), title = el('h2', '', left.length === 1 ? '1 question is not answered' : `${left.length} questions are not answered`);
+    const numbers = el('div', 'p-left'), actions = el('div', 'p-actions');
+    const close = then => { d.close(); then?.(); };
+    title.id = 'p-dialog-title';
+    d.setAttribute('aria-labelledby', title.id);
+    floe.src = '/assets/floe/floe-study.png';
+    floe.alt = '';
+    for (const q of left) {
+      const b = button(q.number, '', () => close(() => goTo(q)));
+      b.setAttribute('aria-label', 'Go to question ' + q.number);
+      numbers.append(b);
+    }
+    const back = button('Keep working', 'r-button', () => close(() => goTo(left[0])));
+    back.autofocus = true;
+    actions.append(back, button('Check anyway', 'r-button r-secondary', () => close(finish)));
+    d.append(floe, title, el('p', '', 'Choose a number to go to that question. Empty questions count as wrong.'), numbers, actions);
+    d.onclick = e => { if (e.target === d) d.close(); };
+    d.onclose = () => d.remove();
+    root.append(d);
+    d.showModal();
+  }
+
   function check() {
-    const left = questions().filter(q => !clean(state.answers[q.number])).length;
-    if (left && !confirm(`${left} question${left > 1 ? 's are' : ' is'} not answered. Check anyway?`)) return;
+    const left = questions().filter(q => !clean(state.answers[q.number]));
+    if (left.length) askUnanswered(left);
+    else finish();
+  }
+  function finish() {
     stopTimer();
     state.checked = true;
     state.best = Math.max(state.best ?? 0, questions().filter(isRight).length);
@@ -266,12 +300,7 @@
     const nav = el('nav', 'p-nav');
     nav.setAttribute('aria-label', 'Question numbers');
     for (const q of all) {
-      const b = button(q.number, '', () => {
-        showTab('questions');
-        const n = document.getElementById('q' + q.number);
-        n.scrollIntoView({ block: 'center' });
-        (n.querySelector('input:checked:enabled') || n.querySelector('input:enabled') || n).focus({ preventScroll: true });
-      });
+      const b = button(q.number, '', () => goTo(q));
       b.dataset.q = q.number;
       nav.append(b);
     }
@@ -286,6 +315,7 @@
       const u = (await auth?.getSession())?.user?.id || null;
       if (u === user) return;
       user = u;
+      $('.p-dialog')?.close();
       stopTimer();
       if (!u) return;
       data ??= await getData();

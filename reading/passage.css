@@ -47,6 +47,15 @@
 .p-nav .done{background:#142746;border-color:#142746;color:white}
 .p-nav .right{background:#17663a;border-color:#17663a;color:white}
 .p-nav .wrong{background:#a3211a;border-color:#a3211a;color:white}
+.p-dialog{width:min(460px,92vw);max-height:92dvh;overflow:auto;border:1px solid #dce6f2;border-radius:24px;padding:28px;text-align:center;color:#142746;background:white;box-shadow:0 24px 80px #14274644}
+.p-dialog::backdrop{background:#14274688;backdrop-filter:blur(2px)}
+.p-dialog img{height:110px;max-width:100%;object-fit:contain}
+.p-dialog h2{margin:10px 0 6px;font-size:22px}
+.p-dialog p{margin:0 0 16px;color:#536780;line-height:1.5}
+.p-left{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:22px}
+.p-left button{min-width:38px;height:36px;border:1px solid #b9c6d8;border-radius:9px;background:#e8efff;color:#142746;font:inherit;cursor:pointer}
+.p-actions{display:flex;flex-wrap:wrap;gap:10px}
+.p-actions button{flex:1 1 160px}
 #passage :is(button,a,input,.p-passage):focus-visible{outline:3px solid #e5b64f;outline-offset:2px}
 @media(max-width:850px){
 .p-tabs{display:flex;gap:8px;margin-bottom:12px;position:sticky;top:0;z-index:2;background:#eff5fc;padding:6px 0}
