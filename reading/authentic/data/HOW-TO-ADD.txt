@@ -1,0 +1,25 @@
+HOW TO ADD A NEW READING PASSAGE
+
+Each passage has two files with the same name, for example ocean-life:
+  reading/authentic/ocean-life.html
+  reading/authentic/data/ocean-life.json
+
+1. Copy star-performers.html and rename it. Change only the <title> text.
+2. Copy data/star-performers.json, rename it, and fill in the new passage.
+   Use only small letters, numbers and - in the name.
+3. Add the name to data/index.json, for example: "ocean-life"
+   The order in index.json is the order on the page.
+
+QUESTION TYPES ("type" in each group)
+  matching  a table with one letter per question; "options" are the letters
+  choice    TRUE / FALSE / NOT GIVEN, YES / NO / NOT GIVEN, or A B C D.
+            Put "options" in the group, or in each question if they differ.
+  text      the student types the answer. "answer" is a list of every
+            accepted spelling, and the first one is shown as the answer.
+            Capital letters do not matter.
+
+"answer" must be exactly the same as one of the options.
+"evidence" must be copied exactly from the passage (it is highlighted there).
+"evidence" and "explanation" may be left out.
+
+Do not rename old files: students' answers are saved under those names.

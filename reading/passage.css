@@ -1,0 +1,66 @@
+/* Reading passage pages: text on the left, questions on the right */
+.r-wrap:has(#passage){max-width:1500px;padding-block:14px}
+.p-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.p-bar a{color:#142746}
+.p-clock{display:flex;align-items:center;gap:12px}
+.p-clock .r-button{padding:8px 14px}
+.p-time{font-weight:700;font-variant-numeric:tabular-nums}
+.p-time.low{color:#b3261e}
+.p-tabs{display:none}
+.p-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;height:calc(100dvh - 220px);min-height:420px}
+.p-pane{background:white;border:1px solid #dce6f2;border-radius:18px;padding:24px;overflow-y:auto}
+.p-passage h1{margin:0 0 6px;font-size:28px}
+.p-intro{color:#536780;font-style:italic;margin:0 0 18px;line-height:1.5}
+.p-para{display:flex;gap:14px;margin-bottom:16px}
+.p-letter{flex:none;width:18px;line-height:1.7}
+.p-text{margin:0;line-height:1.7}
+.p-text mark{background:#ffe49a;color:inherit;border-radius:3px;padding:2px 0}
+.p-group{margin-bottom:32px}
+.p-group h2{font-size:20px;margin:0 0 6px}
+.p-instructions{color:#536780;line-height:1.5;margin:0 0 14px}
+.p-num{display:inline-grid;place-items:center;min-width:30px;height:26px;padding:0 5px;margin-right:4px;border-radius:7px;background:#e8efff;font-size:14px}
+.p-table{overflow-x:auto}
+.p-table table{width:100%;border-collapse:collapse}
+.p-table th,.p-table td{border-bottom:1px solid #dce6f2;padding:8px 2px;text-align:center}
+.p-table th:first-child{text-align:left;font-weight:400;line-height:1.45;padding-right:10px}
+.p-table thead th:first-child{font-weight:700}
+.p-table td label{display:grid;place-items:center;min-width:32px;min-height:36px;cursor:pointer}
+.p-table .p-feedback-row td{text-align:left;padding:4px 0 12px}
+.p-questions input[type=radio]{width:18px;height:18px;margin:0;accent-color:#142746}
+.p-question{border:0;border-bottom:1px solid #dce6f2;margin:0;padding:12px 0;min-width:0;line-height:1.5}
+.p-question legend{padding:0;margin-bottom:8px}
+.p-option{display:flex;align-items:center;gap:10px;padding:7px 4px;cursor:pointer}
+.p-input{display:block;width:min(100%,300px);margin-top:8px;padding:10px 12px;border:1px solid #8b9bb2;border-radius:10px;font:inherit;color:inherit;background:white}
+.p-input:disabled{background:#f3f6fa}
+.p-feedback{margin-top:8px;padding:10px 12px;border-radius:10px;background:#fdeceb}
+.p-feedback.right{background:#e3f5ea}
+.p-feedback strong{color:#a3211a}
+.p-feedback.right strong{color:#17663a}
+.p-feedback p{margin:8px 0 0;line-height:1.5}
+.p-explain{margin-left:12px;border:0;background:none;padding:4px;font:inherit;color:#142746;text-decoration:underline;cursor:pointer}
+.p-score{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:#e8efff;border-radius:14px;padding:14px 18px;margin-bottom:22px}
+.p-score strong{font-size:20px}
+.p-score button{margin-left:auto}
+.p-score:focus,.p-question:focus,.p-table tr:focus{outline:none}
+.p-nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.p-nav button{min-width:38px;height:36px;border:1px solid #b9c6d8;border-radius:9px;background:white;color:#142746;font:inherit;cursor:pointer}
+.p-nav .done{background:#142746;border-color:#142746;color:white}
+.p-nav .right{background:#17663a;border-color:#17663a;color:white}
+.p-nav .wrong{background:#a3211a;border-color:#a3211a;color:white}
+#passage :is(button,a,input,.p-passage):focus-visible{outline:3px solid #e5b64f;outline-offset:2px}
+@media(max-width:850px){
+.p-tabs{display:flex;gap:8px;margin-bottom:12px;position:sticky;top:0;z-index:2;background:#eff5fc;padding:6px 0}
+.p-tabs button{flex:1;padding:10px;border:1px solid #142746;border-radius:10px;background:white;color:#142746;font:inherit;font-weight:650;cursor:pointer}
+.p-tabs [aria-pressed=true]{background:#142746;color:white}
+.p-split{display:block;height:auto;min-height:0}
+.p-pane{padding:18px 16px;overflow:visible}
+.p-split[data-tab=text] .p-questions,.p-split[data-tab=questions] .p-passage{display:none}
+.p-table thead{display:none}
+.p-table table,.p-table tbody{display:block}
+.p-table tr{display:flex;flex-wrap:wrap;border-bottom:1px solid #dce6f2;padding:10px 0}
+.p-table th,.p-table td{border:0;padding:2px 0}
+.p-table th:first-child{flex:0 0 100%;padding:0 0 6px}
+.p-table td{flex:1}
+.p-table td label::before{content:attr(data-option);font-weight:700;font-size:14px}
+.p-table .p-feedback-row td{flex:0 0 100%}
+}
